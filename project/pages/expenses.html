@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>All Expenses</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+
+<body class="bg-gray-100 min-h-screen">
+
+
+    <!-- HEADER -->
+
+    <header class="bg-gradient-to-r from-emerald-500 via-emerald-600 to-teal-600 text-white">
+
+        <div class="max-w-6xl mx-auto px-6 py-5">
+
+            <div class="flex justify-between items-center">
+
+                <div>
+
+                    <h1 class="text-3xl font-bold">
+                        All Expenses
+                    </h1>
+
+                    <p class="text-emerald-100 mt-1">
+                        View and manage your expenses
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="../index.html"
+                    class="bg-white text-emerald-600 px-5 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition"
+                >
+                    Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="max-w-6xl mx-auto px-6 py-8">
+
+
+        <!-- TOP BAR -->
+
+        <div class="bg-white rounded-xl shadow-sm p-6 mb-6">
+
+
+            <div class="flex flex-col md:flex-row gap-4 justify-between">
+
+
+                <!-- Search -->
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search expenses..."
+                    class="w-full md:w-1/2 border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-emerald-500"
+                >
+
+
+                <!-- Category -->
+
+                <select
+                    id="categoryFilter"
+                    class="border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-emerald-500"
+                >
+
+                    <option value="all">
+                        All Categories
+                    </option>
+
+                    <option value="Food">
+                        Food
+                    </option>
+
+                    <option value="Transport">
+                        Transport
+                    </option>
+
+                    <option value="Shopping">
+                        Shopping
+                    </option>
+
+                    <option value="Entertainment">
+                        Entertainment
+                    </option>
+
+                    <option value="Bills">
+                        Bills
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <!-- Add -->
+
+                <a
+                    href="addExpense.html"
+                    class="bg-emerald-500 text-white px-5 py-3 rounded-lg font-semibold text-center hover:bg-emerald-600 transition"
+                >
+                Add Expense
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- EXPENSE LIST -->
+
+        <div
+            id="expenseList"
+            class="bg-white rounded-xl shadow-sm overflow-hidden"
+        >
+
+        </div>
+
+
+    </main>
+
+
+    <script src="../js/expenses.js"></script>
+
+</body>
+
+</html>
